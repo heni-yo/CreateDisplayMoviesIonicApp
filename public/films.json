@@ -1,0 +1,45 @@
+[
+  {
+    "id": 1,
+    "titre": "Inception",
+    "categorie": "Science-Fiction",
+    "description": "Un voleur expérimenté qui s'infiltre dans les rêves des autres pour voler des secrets est chargé d'une mission impossible : l'inception, l'acte de planter une idée dans l'esprit d'une personne.",
+    "photo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop"
+  },
+  {
+    "id": 2,
+    "titre": "The Dark Knight",
+    "categorie": "Action",
+    "description": "Batman accepte l'un de ses plus grands défis psychologiques et moraux lorsqu'il affronte le Joker, un criminel qui cherche à semer le chaos et la destruction à Gotham.",
+    "photo": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop"
+  },
+  {
+    "id": 3,
+    "titre": "Pulp Fiction",
+    "categorie": "Drame",
+    "description": "Les vies de deux tueurs à gages, d'un boxeur, d'un gangster et de sa femme, et d'un couple de braqueurs de restaurants s'entremêlent dans quatre histoires de violence et de rédemption.",
+    "photo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop"
+  },
+  {
+    "id": 4,
+    "titre": "The Matrix",
+    "categorie": "Science-Fiction",
+    "description": "Un programmeur informatique découvre que la réalité qu'il connaît est en fait une simulation créée par des machines intelligentes.",
+    "photo": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop"
+  },
+  {
+    "id": 5,
+    "titre": "Forrest Gump",
+    "categorie": "Drame",
+    "description": "L'histoire de la vie de Forrest Gump, un homme simple avec un QI faible mais un cœur pur, qui vit des événements historiques majeurs des États-Unis.",
+    "photo": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=400&h=600&fit=crop"
+  },
+  {
+    "id": 6,
+    "titre": "Interstellar",
+    "categorie": "Science-Fiction",
+    "description": "Une équipe d'explorateurs voyage à travers un trou de ver dans l'espace dans une tentative de garantir la survie de l'humanité.",
+    "photo": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?w=400&h=600&fit=crop"
+  }
+]
+

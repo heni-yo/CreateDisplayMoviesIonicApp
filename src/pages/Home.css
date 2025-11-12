@@ -1,0 +1,29 @@
+.films-container {
+  display: flex;
+  flex-direction: column;
+  padding: 8px;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  min-height: 400px;
+}
+
+@media (min-width: 768px) {
+  .films-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    padding: 16px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .films-container {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+

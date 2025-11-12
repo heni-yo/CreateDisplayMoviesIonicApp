@@ -1,0 +1,51 @@
+.film-card {
+  margin: 16px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.film-image-container {
+  position: relative;
+  width: 100%;
+}
+
+.film-image {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.heart-button {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  --padding-start: 8px;
+  --padding-end: 8px;
+  --padding-top: 8px;
+  --padding-bottom: 8px;
+  margin: 0;
+  z-index: 10;
+}
+
+.heart-icon {
+  font-size: 28px;
+  color: white;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.3));
+}
+
+.heart-icon.filled {
+  color: #eb445a;
+}
+
+.category-chip {
+  margin-bottom: 12px;
+}
+
+.film-description {
+  color: var(--ion-color-dark);
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
